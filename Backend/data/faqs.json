@@ -1,0 +1,17 @@
+[
+  {
+    "intent": "greeting",
+    "patterns": ["hi", "hello", "hey there", "is anyone there", "good morning", "good day"],
+    "responses": ["Hello! I'm your virtual assistant. How can I help you today?", "Hi there! What can I do for you right now?"]
+  },
+  {
+    "intent": "refund_policy",
+    "patterns": ["how do i get a refund", "return policy", "can i get my money back", "damaged item refund"],
+    "responses": ["We offer a full 30-day money-back guarantee. You can initiate a return directly from your profile dashboard under 'Orders'."]
+  },
+  {
+    "intent": "shipping_time",
+    "patterns": ["delivery time", "how long to ship", "when will my order arrive", "track package"],
+    "responses": ["Standard shipping typically takes 3-5 business days. Express options are available at checkout for 1-2 day delivery."]
+  }
+]
